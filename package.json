@@ -1,0 +1,31 @@
+{
+  "name": "aprendizaje",
+  "version": "1.0.0",
+  "description": "aprendiendo nodejs para backend ",
+  "keywords": [
+    "chat",
+    "telegram",
+    "server"
+  ],
+  "homepage": "https://github.com/Alejandrorua/aprendizaje#readme",
+  "bugs": {
+    "url": "https://github.com/Alejandrorua/aprendizaje/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alejandrorua/aprendizaje.git"
+  },
+  "license": "MIT",
+  "author": "Alejandro Ramos Rua",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "express": "^5.2.1"
+  }
+}
